@@ -8,7 +8,7 @@ from backend.app.main import app
 async def test_webhook_and_summary(monkeypatch):
 	client = AsyncClient(app=app, base_url="http://test")
 	payload = {
-		"sender": "tester@example.com",
+		"sender": "iampriyanshu327@gmail.com",
 		"product": "TestProduct",
 		"message": "Great quality and fast delivery",
 		"answers": ["good", "yes", "yes"]
